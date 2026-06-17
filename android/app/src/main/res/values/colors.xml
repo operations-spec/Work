@@ -1,0 +1,8 @@
+<resources>
+    <color name="pathways_black">#101314</color>
+    <color name="pathways_gold">#B6994E</color>
+    <color name="pathways_cream">#F7F2E7</color>
+    <color name="pathways_surface">#FFFDFC</color>
+    <color name="pathways_border">#DDD2BC</color>
+    <color name="pathways_text_secondary">#6E675B</color>
+</resources>
